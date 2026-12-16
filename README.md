@@ -1,3 +1,9 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
+This project is no longer actively developed or maintained.
+
+For current guidance on instrumenting Go applications with OpenTelemetry and Cloud Trace, check out the [Go instrumentation sample](https://cloud.google.com/trace/docs/setup/go-ot) and [Migrate to OTLP endpoints](https://docs.cloud.google.com/trace/docs/migrate-to-otlp-endpoints).
+
 # Cloud Trace and Cloud Profiler codelab in Go
 
 These are the resource files needed for the Cloud Trace and Cloud Profiler codelab from Google.
